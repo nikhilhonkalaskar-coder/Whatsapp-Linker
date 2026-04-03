@@ -1,0 +1,5 @@
+{
+  "name": "WhatsApp Interakt Linker",
+  "description": "A simple app to open WhatsApp chats via Interakt with a specific phone number.",
+  "requestFramePermissions": []
+}
