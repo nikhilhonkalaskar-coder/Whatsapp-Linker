@@ -18,11 +18,9 @@ Icons & Animation: lucide-react, motion
 
 Make sure you have Node.js installed.
 
-# Clone the repository
-git clone https://github.com/your-username/whatsapp-interakt-linker.git
 
 # Navigate to project folder
-cd whatsapp-interakt-linker
+cd Whatsapp-Linker
 
 # Install dependencies
 npm install
