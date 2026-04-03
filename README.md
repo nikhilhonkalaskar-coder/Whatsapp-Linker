@@ -2,19 +2,19 @@
 
 A fast and modern web application to generate WhatsApp Interakt links with ease. Built using React, TypeScript, Vite, and Tailwind CSS, this tool helps businesses and developers quickly create shareable WhatsApp links for customer communication.
 
-✨ Features
-🔗 Generate WhatsApp Interakt links instantly
-⚡ Built with Vite for lightning-fast performance
-🎨 Clean and responsive UI using Tailwind CSS
-🧩 Modular and scalable React architecture
-📱 Mobile-friendly design
-🛠️ Tech Stack
+ *Features*
+ Generate WhatsApp Interakt links instantly
+ Built with Vite for lightning-fast performance
+ Clean and responsive UI using Tailwind CSS
+ Modular and scalable React architecture
+ Mobile-friendly design
+ *Tech Stack*
 Frontend: React 19, TypeScript
 Build Tool: Vite
 Styling: Tailwind CSS
 Utilities: clsx, tailwind-merge
 Icons & Animation: lucide-react, motion
-📦 Installation
+ Installation
 
 Make sure you have Node.js installed.
 
@@ -26,29 +26,29 @@ cd whatsapp-interakt-linker
 
 # Install dependencies
 npm install
-▶️ Running Locally
+Running Locally
 npm run dev
 
 The app will start on:
 
 http://localhost:5173
-🏗️ Build for Production
+Build for Production
 npm run build
 
 Preview production build:
 
 npm run preview
-⚙️ Environment Variables
+ Environment Variables
 
 Create a .env file based on .env.example if needed:
 
 GEMINI_API_KEY=your_api_key_here
-📁 Project Structure
+ Project Structure
 src/
  ├── App.tsx
  ├── main.tsx
  ├── index.css
-🤝 Contributing
+ Contributing
 
 Contributions are welcome!
 
@@ -60,11 +60,11 @@ Push and create a Pull Request
 
 This project is licensed under the MIT License.
 
-💡 Author
+Author
 
 Developed by Nikhil NH
 
-⭐ Support
+Support
 
 If you like this project, consider giving it a ⭐ on GitHub!
 
