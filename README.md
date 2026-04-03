@@ -1,20 +1,74 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+🚀 WhatsApp Interakt Linker
 
-# Run and deploy your AI Studio app
+A fast and modern web application to generate WhatsApp Interakt links with ease. Built using React, TypeScript, Vite, and Tailwind CSS, this tool helps businesses and developers quickly create shareable WhatsApp links for customer communication.
 
-This contains everything you need to run your app locally.
+✨ Features
+🔗 Generate WhatsApp Interakt links instantly
+⚡ Built with Vite for lightning-fast performance
+🎨 Clean and responsive UI using Tailwind CSS
+🧩 Modular and scalable React architecture
+📱 Mobile-friendly design
+🛠️ Tech Stack
+Frontend: React 19, TypeScript
+Build Tool: Vite
+Styling: Tailwind CSS
+Utilities: clsx, tailwind-merge
+Icons & Animation: lucide-react, motion
+📦 Installation
 
-View your app in AI Studio: https://ai.studio/apps/d74ba9bf-5900-4013-b597-529c412bc060
+Make sure you have Node.js installed.
 
-## Run Locally
+# Clone the repository
+git clone https://github.com/your-username/whatsapp-interakt-linker.git
 
-**Prerequisites:**  Node.js
+# Navigate to project folder
+cd whatsapp-interakt-linker
+
+# Install dependencies
+npm install
+▶️ Running Locally
+npm run dev
+
+The app will start on:
+
+http://localhost:5173
+🏗️ Build for Production
+npm run build
+
+Preview production build:
+
+npm run preview
+⚙️ Environment Variables
+
+Create a .env file based on .env.example if needed:
+
+GEMINI_API_KEY=your_api_key_here
+📁 Project Structure
+src/
+ ├── App.tsx
+ ├── main.tsx
+ ├── index.css
+🤝 Contributing
+
+Contributions are welcome!
+
+Fork the repo
+Create a new branch (feature/your-feature)
+Commit your changes
+Push and create a Pull Request
+📄 License
+
+This project is licensed under the MIT License.
+
+💡 Author
+
+Developed by Nikhil NH
+
+⭐ Support
+
+If you like this project, consider giving it a ⭐ on GitHub!
 
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+
+
+
